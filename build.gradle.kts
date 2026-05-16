@@ -60,6 +60,7 @@ dependencies {
     testRuntimeOnly(libs.junit.jupiter.engine)
     testRuntimeOnly(libs.junit.platform.launcher)
     testImplementation(libs.assertj.core)
+    implementation("com.microsoft.playwright:playwright:${project.properties["playwrightVersion"]!!}")
 }
 
 tasks.withType<JavaCompile>().configureEach {
